@@ -1,10 +1,10 @@
 """One Line: The Funniest Excuse for Calling in Sick.
 
-Draft thinking: everyone has sent the flat "not feeling well" text, so
-the joke needs a specific scene instead. A witness who overreacts
-(a pet, a roommate, the thermometer) gives the excuse a story, and
-the closing beat should make staying home sound like someone else's
-decision, not mine.
+Draft thinking: the flat "not feeling well" text is forgettable, so
+the joke needs a specific scene and a witness who overreacts. A pet,
+a roommate, or the thermometer can turn a sick day into a story,
+and the closing beat should make staying home sound like someone
+else's decision, not mine.
 """
 
 import os
